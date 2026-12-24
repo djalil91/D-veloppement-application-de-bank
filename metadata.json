@@ -1,0 +1,6 @@
+{
+  "name": "CPA - Monétique Stats",
+  "description": "Application statistique relative aux moyens de paiement monétiques pour le Crédit Populaire d'Algérie.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
